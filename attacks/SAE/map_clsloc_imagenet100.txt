@@ -1,0 +1,100 @@
+n01514668,7,rooster
+n01531178,11,goldfinch
+n01537544,14,indigo bunting
+n01689811,44,alligator lizard
+n01729322,54,eastern hog-nosed snake
+n01744401,62,African rock python
+n01774384,75,southern black widow
+n01775062,77,wolf spider
+n01806567,85,quail
+n01882714,105,koala
+n01914609,108,sea anemone
+n01984695,123,spiny lobster
+n01990800,126,isopod
+n02002556,127,white stork
+n02011460,133,bittern bird
+n02033041,142,dowitcher
+n02088094,160,Afghan Hound
+n02091467,174,Norwegian Elkhound
+n02094258,186,Norwich Terrier
+n02096177,192,Cairn Terrier
+n02101388,215,Brittany dog
+n02102318,219,Cocker Spaniel
+n02105056,224,Groenendael dog
+n02107574,238,Greater Swiss Mountain Dog
+n02107908,240,Appenzeller Sennenhund
+n02112137,260,Chow Chow
+n02112706,262,brussels griffon
+n02115913,274,dhole
+n02116738,275,African wild dog
+n02120079,279,Arctic fox
+n02123597,284,Siamese cat
+n02128385,288,leopard
+n02128757,289,snow leopard
+n02168699,303,longhorn beetle
+n02229544,312,cricket insect
+n02279972,323,monarch butterfly
+n02280649,324,small white butterfly
+n02363005,337,beaver
+n02526121,390,eel
+n02536864,391,silver salmon
+n02640242,394,sturgeon
+n02669723,400,academic gown
+n02749479,413,assault rifle
+n02786058,419,Band-Aid
+n02814860,437,lighthouse
+n02840245,446,ring binder
+n02917067,466,high-speed train
+n02948072,470,candle
+n02950826,471,cannon
+n02951585,473,can opener
+n02971356,478,cardboard box / carton
+n03000247,490,chain mail
+n03016953,493,chiffonier
+n03017168,494,bell or wind chime
+n03075370,507,combination lock
+n03085013,508,computer keyboard
+n03089624,509,candy store
+n03109150,512,corkscrew
+n03141823,523,crutch
+n03223299,539,doormat
+n03250847,542,drumstick
+n03290653,548,entertainment center
+n03485407,590,hand-held computer
+n03527444,597,holster
+n03532672,600,hook
+n03657121,622,lens cap
+n03691459,632,music speaker
+n03697007,634,sawmill
+n03710193,637,mailbox
+n03759954,650,microphone
+n03775071,658,mitten
+n03785016,665,moped
+n03884397,699,pan flute
+n03891332,704,parking meter
+n03942813,722,ping-pong ball
+n03967562,730,farm plow
+n04026417,748,purse
+n04074963,761,remote control
+n04152593,782,CRT monitor
+n04153751,783,screw
+n04266014,812,space shuttle
+n04355933,836,sunglasses
+n04371430,842,swim trunks / shorts
+n04399382,850,teddy bear
+n04409515,852,tennis ball
+n04428191,856,threshing machine
+n04442312,859,toaster
+n04525305,886,vending machine
+n04550184,894,wardrobe
+n04591157,906,Windsor tie
+n04599235,911,wool
+n04604644,912,split-rail fence
+n07614500,928,ice cream
+n07831146,959,carbonara
+n07892512,966,red wine
+n09468604,979,valley
+n12267677,988,acorn
+n12620546,989,rose hip
+n12768682,990,horse chestnut seed
+n15075141,999,toilet paper

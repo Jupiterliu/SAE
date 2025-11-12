@@ -1,0 +1,11 @@
+{'batch_size': 16,
+ 'ckpt': WindowsPath('workdirs/CGKQ/model.pth'),
+ 'command': None,
+ 'data_root': WindowsPath('D:/Sharing/Programs/3-Durable-Adv/PyCIL-master/attacks/GAT/examples/../data/in_1k'),
+ 'dataset': 'imagenet',
+ 'device': device(type='cuda'),
+ 'expid': 'CGKQ',
+ 'seed': 0,
+ 'tar_classes': 24,
+ 'verbose': False,
+ 'workdir': WindowsPath('workdirs/CGKQ')}
