@@ -1,15 +1,19 @@
 # SAE: Sustainable Adversarial Example Evaluation Framework for Class-Incremental Learning
 
-## 🌟 Overview
+## 🕒 News
 
 📌**2025-11-08**: _Our work "Improving Sustainability of Adversarial Examples in Class-Incremental Learning" has been accepted as a poster by [AAAI 2026](https://aaai.org/conference/aaai/aaai-26/). 
 The paper will be presented at the conference._
 
 📌**2025-11-12**: _You can find the Extended Version of our papaer in [Arxiv](https://arxiv.org/abs/2511.09088)._
 
+## 🌟 Overview
+
 **SAE (Sustainable Adversarial Example)** is a *universal adversarial attack framework* targeting **Class-Incremental Learning (CIL)**. This repository provides a comprehensive pipeline for both CIL training and benchmarking multiple attack methods, including our proposed SAE approach.
 
-The project integrates with [PyCIL: A Python Toolbox for Class-Incremental Learning](https://github.com/LAMDA-CL/PyCIL) for CIL model training. It also supports benchmarking several attack baselines alongside SAE, enabling fair and reproducible evaluations of adversarial robustness across CIL methods.
+<div align="center">
+<img src="./utils/images/framework.png" width="800px">
+</div>
 
 If you are interested in our work, please refer to:
 ```
@@ -114,3 +118,13 @@ You can reproduce the overall evaluation results by runing the below scripts (re
 #### Benchmark Results
 
 All benchmark results are available in the `appendix.pdf` of Supplementary Material.
+
+
+## License
+
+Please check the MIT [license]() that is listed in this repository.
+
+## Acknowledgments
+We thank the following repos providing helpful components/functions in our work.
+
+* [PyCIL: A Python Toolbox for Class-Incremental Learning](https://github.com/LAMDA-CL/PyCIL)
