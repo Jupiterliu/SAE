@@ -2,7 +2,7 @@
 
 ## 🌟 Overview
 
-📌**2025-02-20**: _Our work "Improving Sustainability of Adversarial Examples in Class-Incremental Learning" has been accepted as a poster by [AAAI 2026](https://aaai.org/conference/aaai/aaai-26/). 
+📌**2025-11-08**: _Our work "Improving Sustainability of Adversarial Examples in Class-Incremental Learning" has been accepted as a poster by [AAAI 2026](https://aaai.org/conference/aaai/aaai-26/). 
 The paper will be presented at the conference._
 
 📌**2025-11-12**: _You can find the Extended Version of our papaer in [Arxiv](https://arxiv.org/abs/2511.09088)._
