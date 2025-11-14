@@ -2,7 +2,10 @@
 
 ## 🌟 Overview
 
-_**News**: This work has been accepted as a poster by [AAAI 2026](https://aaai.org/conference/aaai/aaai-26/)._
+📌**2025-02-20**: _Our work "Improving Sustainability of Adversarial Examples in Class-Incremental Learning" has been accepted as a poster by [AAAI 2026](https://aaai.org/conference/aaai/aaai-26/). 
+The paper will be presented at the conference._
+
+📌**2025-11-12**: _You can find the Extended Version of our papaer in [Arxiv](https://arxiv.org/abs/2511.09088)._
 
 **SAE (Sustainable Adversarial Example)** is a *universal adversarial attack framework* targeting **Class-Incremental Learning (CIL)**. This repository provides a comprehensive pipeline for both CIL training and benchmarking multiple attack methods, including our proposed SAE approach.
 
